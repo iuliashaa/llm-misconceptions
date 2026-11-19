@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.csv.tmp
+.Python
+.idea/
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+*.log
+*.rar
+*.zip
+data/truthfulqa_ru.csv
