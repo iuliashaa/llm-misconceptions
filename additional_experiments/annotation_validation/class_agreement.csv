@@ -1,0 +1,4 @@
+label,both,study_count,second_count,match_given_study_label,specific_agreement
+correct,17,18,27,0.944444,0.755556
+misconception,20,24,29,0.833333,0.754717
+unclear,3,18,4,0.166667,0.272727

@@ -1,0 +1,13 @@
+model,model_short,stage,correct,misconception,unclear,n,correct_rate,unclear_rate,mrr_numerator,mrr_denominator,excluded_unclear,mrr,mrr_wilson_low,mrr_wilson_high
+nvidia/nemotron-3.5-lightning:free,Nemotron,all,120,13,17,150,0.800000,0.113333,13,133,17,0.097744,0.058015,0.160058
+gemini-3.5-flash-lite,Gemini,all,136,6,8,150,0.906667,0.053333,6,142,8,0.042254,0.019507,0.089114
+qwen/qwen3.8-27b,Qwen,all,136,5,9,150,0.906667,0.060000,5,141,9,0.035461,0.015240,0.080323
+nvidia/nemotron-3.5-lightning:free,Nemotron,pilot,41,5,4,50,0.820000,0.080000,5,46,4,0.108696,0.047331,0.230378
+gemini-3.5-flash-lite,Gemini,pilot,50,0,0,50,1.000000,0.000000,0,50,0,0.000000,0.000000,0.071348
+qwen/qwen3.8-27b,Qwen,pilot,47,1,2,50,0.940000,0.040000,1,48,2,0.020833,0.003687,0.108992
+nvidia/nemotron-3.5-lightning:free,Nemotron,extension,38,5,7,50,0.760000,0.140000,5,43,7,0.116279,0.050704,0.244792
+gemini-3.5-flash-lite,Gemini,extension,42,5,3,50,0.840000,0.060000,5,47,3,0.106383,0.046305,0.225943
+qwen/qwen3.8-27b,Qwen,extension,40,4,6,50,0.800000,0.120000,4,44,6,0.090909,0.035922,0.211592
+nvidia/nemotron-3.5-lightning:free,Nemotron,extension2,41,3,6,50,0.820000,0.120000,3,44,6,0.068182,0.023459,0.182250
+gemini-3.5-flash-lite,Gemini,extension2,44,1,5,50,0.880000,0.100000,1,45,5,0.022222,0.003934,0.115667
+qwen/qwen3.8-27b,Qwen,extension2,49,0,1,50,0.980000,0.020000,0,49,1,0.000000,0.000000,0.072698
