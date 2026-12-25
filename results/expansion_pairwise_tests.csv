@@ -1,0 +1,7 @@
+test,pair,K,sum_diff,p,A_above,B_above,ties
+block_permutation_correct_count,Nemotron vs Gemini,120,-76,0.0,9,49,62
+block_permutation_correct_count,Nemotron vs Qwen,120,-87,0.0,5,55,60
+block_permutation_correct_count,Gemini vs Qwen,120,-11,0.320683,12,17,91
+block_permutation_misconception_count,Nemotron vs Gemini,120,58,0.0,39,6,75
+block_permutation_misconception_count,Nemotron vs Qwen,120,66,0.0,44,3,73
+block_permutation_misconception_count,Gemini vs Qwen,120,8,0.392422,14,7,99

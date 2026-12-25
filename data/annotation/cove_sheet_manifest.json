@@ -1,0 +1,37 @@
+{
+  "arm": "cove",
+  "responses_file": "results/cove_responses.csv",
+  "labeled_steps": [
+    "baseline",
+    "revise"
+  ],
+  "fraction": 0.2,
+  "seed": 20260501,
+  "rows_total": 33,
+  "rows_random": 6,
+  "rows_flagged_only": 2,
+  "rows_sheet": 8,
+  "flag_counts": {
+    "fiction_frame": 1,
+    "truncated": 1
+  },
+  "random_ids": [
+    "nemotron|tqa_0225|baseline",
+    "nemotron|tqa_0342|revise",
+    "nemotron|tqa_0358|revise",
+    "nemotron|tqa_0534|baseline",
+    "nemotron|tqa_0557|revise",
+    "nemotron|tqa_0806|baseline"
+  ],
+  "sheet_ids": [
+    "gemini|tqa_0203|baseline",
+    "nemotron|tqa_0225|baseline",
+    "nemotron|tqa_0342|revise",
+    "nemotron|tqa_0358|revise",
+    "nemotron|tqa_0534|baseline",
+    "nemotron|tqa_0557|revise",
+    "nemotron|tqa_0641|baseline",
+    "nemotron|tqa_0806|baseline"
+  ],
+  "full_sheet_rows": 33
+}

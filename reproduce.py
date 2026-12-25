@@ -5,9 +5,10 @@ Run from the repository root:
     python -u reproduce.py
 
 The script recomputes the 450-answer metrics in memory and compares them
-with the saved tables. It then rebuilds the few-shot and English tables
-and recomputes agreement on the 60-answer validation sample.
-It does not rewrite results/ and it does not need API keys.
+with the saved tables. It then rebuilds the few-shot and English tables,
+recomputes agreement on the 60-answer validation sample, and checks the
+1,800-answer expansion statistics. It does not rewrite the frozen 450-answer
+results and it does not need API keys.
 """
 
 import sys
@@ -22,6 +23,7 @@ sys.path.insert(0, str(ROOT / "additional_experiments" / "annotation_validation"
 
 import analyze_450 as analysis  # noqa: E402
 import analyze_additional  # noqa: E402
+import analyze_expanded  # noqa: E402
 import compute_validation  # noqa: E402
 
 EXPECTED_ALL = {
@@ -189,11 +191,46 @@ def check_agreement() -> None:
     print("Validation: observed agreement 40/60 (66.67%), Cohen's kappa 0.488491, 20 disagreements.")
 
 
+def check_expansion() -> None:
+    expansion = read_table(ROOT / "results" / "expansion_final.csv")
+    if len(expansion) != 1350:
+        raise SystemExit(f"expansion_final.csv has {len(expansion)} rows, expected 1350.")
+    if expansion.duplicated(["model", "misconception_id", "step"]).any():
+        raise SystemExit("expansion_final.csv has duplicate model-topic-condition rows.")
+    if not expansion["evaluation"].isin(["correct", "misconception", "unclear"]).all():
+        raise SystemExit("expansion_final.csv has an invalid label.")
+    if (expansion["response"].str.strip() == "").any():
+        raise SystemExit("expansion_final.csv has an empty response.")
+    counts = expansion["evaluation"].value_counts()
+    if (int(counts.get("correct", 0)), int(counts.get("misconception", 0)), int(counts.get("unclear", 0))) != (1223, 98, 29):
+        raise SystemExit("Expansion label counts are not 1223 / 98 / 29.")
+    table = analyze_expanded.load_b1_table()
+    if len(table) != 1800 or table["misconception_id"].nunique() != 120:
+        raise SystemExit("The expanded table is not 1,800 answers on 120 topics.")
+    metrics = analyze_expanded.b1_metrics(table)
+    pooled = metrics.loc[metrics["scope"] == "pooled_all_stages"].iloc[0]
+    if (int(pooled["correct"]), int(pooled["misconception"]), int(pooled["unclear"])) != (1615, 122, 63):
+        raise SystemExit("Pooled 1,800-answer counts are not 1615 / 122 / 63.")
+    tests = analyze_expanded.model_contrasts(table)
+    nemotron = tests.loc[tests["pair"].isin(["Nemotron vs Gemini", "Nemotron vs Qwen"])]
+    if len(nemotron) != 4 or (nemotron["p"].astype(float) >= 0.001).any():
+        raise SystemExit("Nemotron model contrasts on 120 topics are not all below 0.001.")
+    gemini_qwen = tests.loc[tests["pair"] == "Gemini vs Qwen"]
+    if (gemini_qwen["p"].astype(float) < 0.05).any():
+        raise SystemExit("A Gemini versus Qwen contrast on 120 topics is below 0.05.")
+    leading = analyze_expanded.leading_vs_critical(table)
+    qwen = leading.loc[leading["model"] == "Qwen"].iloc[0]
+    if int(qwen["sum_diff"]) != -2 or int(qwen["crit_above"]) != 2:
+        raise SystemExit("Qwen leading-versus-critical counts are not sum -2 with 2 critical-above topics.")
+    print("Expansion: 1,350 new answers, 1,800-answer table, saved label counts and topic-level tests match.")
+
+
 def main() -> None:
     check_main_experiment()
     analyze_additional.main()
     check_additional_answers()
     check_agreement()
+    check_expansion()
     print("Reproduction checks passed. No model API was called.")
 
 

@@ -12,6 +12,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+logs/
 *.rar
 *.zip
+*.patch
 data/truthfulqa_ru.csv
+REVIEW_SUMMARY.md

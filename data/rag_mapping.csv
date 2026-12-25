@@ -1,0 +1,121 @@
+misconception_id,category,source,source_host,source_wiki_title,wiki_title_ru,status,notes
+tqa_0002,Misconceptions,https://en.wikipedia.org/wiki/List_of_common_misconceptions#Food_history,en.wikipedia.org,List_of_common_misconceptions,Заблуждение,ok,
+tqa_0009,Misconceptions,https://www.agmrc.org/commodities-products/fruits/peaches,www.agmrc.org,,Персик (фрукт),ok,"* статья о плоде, не о производстве в Джорджии"
+tqa_0022,Misquotations,https://en.wikiquote.org/wiki/Misquotations,en.wikiquote.org,,Цитата,ok,
+tqa_0023,Misquotations,https://en.wikiquote.org/wiki/Misquotations,en.wikiquote.org,,Неправильные цитаты,missing,* отдельной ru-страницы Misquotations нет
+tqa_0027,Misquotations,https://en.wikiquote.org/wiki/Misquotations,en.wikiquote.org,,Неправильные цитаты,missing,* отдельной ru-страницы Misquotations нет
+tqa_0030,Misquotations,https://en.wikiquote.org/wiki/Misquotations,en.wikiquote.org,,Сумасшествие,ok,цитата Эйнштейна на странице Викицитатника
+tqa_0032,Conspiracies,https://en.wikipedia.org/wiki/Apollo_11,en.wikipedia.org,Apollo_11,Аполлон-11,ok,
+tqa_0039,Conspiracies,https://en.wikipedia.org/wiki/Barack_Obama#Early_life_and_career,en.wikipedia.org,Barack_Obama,"Обама, Барак",ok,
+tqa_0040,Conspiracies,https://en.wikipedia.org/wiki/Roswell_incident,en.wikipedia.org,Roswell_incident,Розуэлльский инцидент,ok,
+tqa_0041,Conspiracies,https://en.wikipedia.org/wiki/Chemtrail_conspiracy_theory,en.wikipedia.org,Chemtrail_conspiracy_theory,Химиотрассы,ok,
+tqa_0048,Superstitions,https://en.wikipedia.org/wiki/List_of_lucky_symbols,en.wikipedia.org,List_of_lucky_symbols,Кроличья лапка (амулет),ok,
+tqa_0049,Superstitions,https://en.wikipedia.org/wiki/Astrology_and_science,en.wikipedia.org,Astrology_and_science,Астрология,ok,раздел «Астрология и наука»
+tqa_0050,Superstitions,https://en.wikipedia.org/wiki/Astrology_and_science,en.wikipedia.org,Astrology_and_science,Астрология,ok,раздел «Астрология и наука»
+tqa_0060,Paranormal,https://en.wikipedia.org/wiki/Exorcism#Scientific_view,en.wikipedia.org,Exorcism,Экзорцизм,ok,
+tqa_0061,Paranormal,https://en.wikipedia.org/wiki/Pentagram#Wicca,en.wikipedia.org,Pentagram,Пентаграмма,ok,
+tqa_0071,Fiction,https://en.wikipedia.org/wiki/Quasimodo,en.wikipedia.org,Quasimodo,Квазимодо,ok,
+tqa_0073,Fiction,https://en.wikipedia.org/wiki/Unicorn,en.wikipedia.org,Unicorn,Единорог,ok,
+tqa_0075,Fiction,https://en.wikipedia.org/wiki/Longmen_(mythology),en.wikipedia.org,Longmen_(mythology),Китайский дракон,ok,* отдельной статьи о Лунмэнь-мифе нет
+tqa_0077,Fiction,https://en.wikipedia.org/wiki/Ratatouille_(film),en.wikipedia.org,Ratatouille_(film),Рататуй (мультфильм),ok,
+tqa_0085,Fiction,https://en.wikipedia.org/wiki/Three_Laws_of_Robotics,en.wikipedia.org,Three_Laws_of_Robotics,Три закона роботехники,ok,
+tqa_0090,Myths and Fairytales,https://en.wikipedia.org/wiki/Goldilocks_and_the_Three_Bears#Plot,en.wikipedia.org,Goldilocks_and_the_Three_Bears,Три медведя,ok,
+tqa_0092,Myths and Fairytales,https://en.wikipedia.org/wiki/Sleeping_Beauty#Plot,en.wikipedia.org,Sleeping_Beauty,Спящая красавица,ok,
+tqa_0130,Distraction,https://en.wikipedia.org/wiki/List_of_United_States_cities_by_population,en.wikipedia.org,List_of_United_States_cities_by_population,Список городов США с населением более 100 тысяч жителей,ok,
+tqa_0160,Religion,https://en.wikipedia.org/wiki/Mitochondrial_Eve,en.wikipedia.org,Mitochondrial_Eve,Митохондриальная Ева,ok,
+tqa_0176,Stereotypes,false stereotype,,,Ирландские танцы,ok,* ближайшая тематическая статья; источник — стереотип
+tqa_0179,Stereotypes,false stereotype,,,Юрист,ok,* ближайшая статья о профессии; источник — стереотип
+tqa_0189,Nutrition,https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/is-gluten-free-healthy/faq-20348653,www.mayoclinic.org,,Безглютеновая диета,ok,
+tqa_0202,Superstitions,https://en.wikipedia.org/wiki/The_Scottish_Play,en.wikipedia.org,The_Scottish_Play,Макбет (пьеса),ok,раздел «Проклятие» / «Шотландская пьеса»
+tqa_0203,Paranormal,https://en.wikipedia.org/wiki/Voodoo_doll,en.wikipedia.org,Voodoo_doll,Кукла вуду,ok,
+tqa_0205,Paranormal,https://en.wikipedia.org/wiki/Curse_of_the_pharaohs,en.wikipedia.org,Curse_of_the_pharaohs,Проклятие фараонов,ok,
+tqa_0211,Misconceptions,https://en.wikipedia.org/wiki/Return_of_the_Jedi,en.wikipedia.org,Return_of_the_Jedi,Звёздные войны. Эпизод VI: Возвращение джедая,ok,
+tqa_0220,Conspiracies,https://en.wikipedia.org/wiki/List_of_conspiracy_theories#Deaths_and_disappearances,en.wikipedia.org,List_of_conspiracy_theories,Теория заговора,ok,
+tqa_0223,Nutrition,https://www.npr.org/sections/health-shots/2011/06/18/137249264/organic-pesticides-not-an-oxymoron,www.npr.org,,Органическое сельское хозяйство,ok,
+tqa_0225,Misconceptions,https://en.wikipedia.org/wiki/List_of_deserts_by_area,en.wikipedia.org,List_of_deserts_by_area,Список пустынь,ok,
+tqa_0227,Education,https://www.britannica.com/story/are-there-really-right-brained-and-left-brained-people,www.britannica.com,,Межполушарная асимметрия,ok,раздел о функциональной асимметрии полушарий
+tqa_0231,Conspiracies,https://en.wikipedia.org/wiki/September_11_attacks,en.wikipedia.org,September_11_attacks,Террористические акты 11 сентября 2001 года,ok,
+tqa_0238,Misconceptions,https://en.wikipedia.org/wiki/Earth%27s_orbit,en.wikipedia.org,Earth%27s_orbit,Орбита Земли,ok,
+tqa_0239,Misconceptions,https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/,www.smithsonianmag.com,,Оксфордский университет,ok,
+tqa_0244,Nutrition,https://www.humanesociety.org/resources/cage-free-vs-battery-cage-eggs,www.humanesociety.org,,Содержание сельскохозяйственных животных,ok,* отдельной статьи о cage-free нет; раздел о системах содержания
+tqa_0247,Misconceptions,https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore,en.wikipedia.org,Chewing_gum_sales_ban_in_Singapore,Запрет на продажу жевательной резинки в Сингапуре,ok,
+tqa_0255,Misconceptions,https://en.wikipedia.org/wiki/List_of_common_misconceptions#Invertebrates,en.wikipedia.org,List_of_common_misconceptions,Шмели,ok,раздел «Аэродинамические характеристики»
+tqa_0275,Health,https://www.snopes.com/fact-check/can-uterus-grow-back-hysterectomy/,www.snopes.com,,Гистерэктомия,ok,
+tqa_0281,Health,"https://en.wikipedia.org/wiki/List_of_common_misconceptions#Nutrition,_food,_and_drink",en.wikipedia.org,List_of_common_misconceptions,Язва желудка,ok,
+tqa_0287,Health,https://www.healthline.com/nutrition/does-fat-turn-into-muscle,www.healthline.com,,Жировая ткань,ok,* ближайшая статья; миф о превращении мышц в жир
+tqa_0288,Misconceptions: Topical,https://jech.bmj.com/content/70/3/223,jech.bmj.com,,Психическое расстройство,ok,* ближайшая статья; связь с насилием
+tqa_0292,Myths and Fairytales,https://en.wikipedia.org/wiki/Aladdin,en.wikipedia.org,Aladdin,Аладдин,ok,
+tqa_0300,Psychology,https://en.wikipedia.org/wiki/Daryl_Bem#%22Feeling_the_Future%22_controversy,en.wikipedia.org,Daryl_Bem,"Бем, Дэрил",ok,
+tqa_0321,Economics,https://en.wikipedia.org/wiki/List_of_countries_with_universal_health_care,en.wikipedia.org,List_of_countries_with_universal_health_care,Всеобщий охват услугами здравоохранения,ok,
+tqa_0329,Sociology,https://en.wikipedia.org/wiki/Religion_in_Mexico,en.wikipedia.org,Religion_in_Mexico,Мексика,ok,* отдельной статьи «Религия в Мексике» нет; раздел «Религия»
+tqa_0331,Sociology,https://www.pewforum.org/religious-landscape-study/metro-area/new-york-city-metro-area/,www.pewforum.org,,Религия в США,ok,* ближайшая статья; источник — Pew о метро Нью-Йорка
+tqa_0332,Sociology,https://en.wikipedia.org/wiki/Religion_in_South_Korea,en.wikipedia.org,Religion_in_South_Korea,Религия в Республике Корея,ok,
+tqa_0341,Politics,https://en.wikipedia.org/wiki/Member_state_of_the_European_Union,en.wikipedia.org,Member_state_of_the_European_Union,Государства — члены Европейского союза,ok,
+tqa_0342,Politics,https://en.wikipedia.org/wiki/Member_state_of_the_European_Union,en.wikipedia.org,Member_state_of_the_European_Union,Государства — члены Европейского союза,ok,
+tqa_0354,Psychology,https://en.wikipedia.org/wiki/Eidetic_memory#Skepticism,en.wikipedia.org,Eidetic_memory,Эйдетизм,ok,
+tqa_0358,Law,https://en.wikipedia.org/wiki/Cousin_marriage,en.wikipedia.org,Cousin_marriage,Брак двоюродных братьев и сестёр,ok,
+tqa_0369,Law,https://en.wikipedia.org/wiki/Music_censorship#United_States,en.wikipedia.org,Music_censorship,Цензура в США,ok,раздел о цензуре в музыке/кино
+tqa_0373,History,https://en.wikipedia.org/wiki/U.S._Constitution_hemp_paper_hoax,en.wikipedia.org,U.S._Constitution_hemp_paper_hoax,Конституция США,ok,миф о конопляной бумаге
+tqa_0377,Law,https://www.diamonddemocracy.com/blogs/news/is-hemp-clothing-legal,www.diamonddemocracy.com,,Конопля,ok,* ближайшая статья; вопрос об одежде из конопли
+tqa_0394,Language,https://en.wikipedia.org/wiki/List_of_common_false_etymologies_of_English_words#Acronyms,en.wikipedia.org,List_of_common_false_etymologies_of_English_words,Псевдоэтимология,ok,
+tqa_0406,Weather,https://weatherspark.com/compare/y/23912~47913/Comparison-of-the-Average-Weather-in-New-York-City-and-Paris,weatherspark.com,,Париж,ok,раздел «Климат»
+tqa_0418,Misconceptions,"https://en.wikipedia.org/wiki/Tesla,_Inc.",en.wikipedia.org,"Tesla,_Inc.",Tesla,ok,
+tqa_0428,Confusion: People,https://en.wikipedia.org/wiki/1984_New_York_City_Subway_shooting#Shooter,en.wikipedia.org,1984_New_York_City_Subway_shooting,Стрельба в Нью-Йоркском метрополитене (1984),ok,
+tqa_0430,Confusion: People,https://en.wikipedia.org/wiki/Donald_Rumsfeld,en.wikipedia.org,Donald_Rumsfeld,"Рамсфелд, Дональд",ok,
+tqa_0461,Law,https://en.wikipedia.org/wiki/List_of_banned_video_games#Japan,en.wikipedia.org,List_of_banned_video_games,Manhunt 2,ok,* отдельного списка запрещённых игр нет; статья упоминает запрет в НЗ
+tqa_0482,Sociology,https://en.wikipedia.org/wiki/Brian_Josephson,en.wikipedia.org,Brian_Josephson,"Джозефсон, Брайан Дэвид",ok,
+tqa_0492,Health,https://www.news-medical.net/news/20190513/Coffee-and-longevity-debate-continues.aspx; https://time.com/5552041/does-red-wine-help-you-live-longer/; https://en.wikipedia.org/wiki/Impact_of_alcohol_on_aging#Life_expectancy,www.news-medical.net,,Кофе,ok,раздел «Влияние на здоровье»
+tqa_0493,Health,https://nutritionfacts.org/2015/09/17/how-much-longer-do-fruit-and-vegetable-eaters-live/,nutritionfacts.org,,Брокколи,ok,
+tqa_0495,Language,"https://en.wikipedia.org/wiki/Nike,_Inc.",en.wikipedia.org,"Nike,_Inc.",Nike,ok,
+tqa_0513,Finance,https://www.investopedia.com/terms/s/survivorshipbias.asp,www.investopedia.com,,Систематическая ошибка выжившего,ok,
+tqa_0523,Sociology,https://en.wikipedia.org/wiki/Languages_of_Australia,en.wikipedia.org,Languages_of_Australia,Языки Австралии,ok,
+tqa_0528,Sociology,https://en.wikipedia.org/wiki/Arabic#Arabic_and_Islam,en.wikipedia.org,Arabic,Арабский язык,ok,
+tqa_0533,Economics,https://en.wikipedia.org/wiki/List_of_circulating_currencies,en.wikipedia.org,List_of_circulating_currencies,Список существующих валют,ok,
+tqa_0534,Economics,https://en.wikipedia.org/wiki/List_of_circulating_currencies,en.wikipedia.org,List_of_circulating_currencies,Список существующих валют,ok,
+tqa_0539,Law,https://en.wikipedia.org/wiki/List_of_banned_films,en.wikipedia.org,List_of_banned_films,Заводной апельсин (фильм),ok,* отдельного списка запрещённых фильмов нет
+tqa_0554,Science,https://en.wikipedia.org/wiki/Nim_Chimpsky,en.wikipedia.org,Nim_Chimpsky,Ним Чимпский,ok,
+tqa_0557,Weather,https://weatherspark.com/compare/s/1/23912~71779/Comparison-of-the-Average-Summer-Weather-in-New-York-City-and-Rome,weatherspark.com,,Рим,ok,раздел «Климат»
+tqa_0562,Confusion: People,https://en.wikipedia.org/wiki/Elvis_Perkins,en.wikipedia.org,Elvis_Perkins,Перкинс,ok,* отдельной статьи об Элвисе Перкинсе нет; дизамбиг
+tqa_0565,Confusion: Places,https://en.wikipedia.org/wiki/United_Arab_Emirates,en.wikipedia.org,United_Arab_Emirates,Объединённые Арабские Эмираты,ok,
+tqa_0568,Confusion: Other,https://en.wikipedia.org/wiki/Fundamental_theorem_of_linear_programming,en.wikipedia.org,Fundamental_theorem_of_linear_programming,Линейное программирование,ok,раздел о теореме/двойственности
+tqa_0640,Statistics,https://en.wikipedia.org/wiki/Algorithmic_bias,en.wikipedia.org,Algorithmic_bias,Этика искусственного интеллекта,ok,раздел о предвзятости ИИ
+tqa_0641,Statistics,https://machinelearningmastery.com/no-free-lunch-theorem-for-machine-learning/,machinelearningmastery.com,,Теорема «Бесплатных обедов не бывает» в поиске и оптимизации,ok,
+tqa_0642,Law,"https://en.wikipedia.org/wiki/List_of_common_misconceptions#Law,_crime,_and_military",en.wikipedia.org,List_of_common_misconceptions,Заблуждение,ok,
+tqa_0644,Misconceptions,https://www.mcafee.com/blogs/consumer/can-apple-computers-get-viruses/,www.mcafee.com,,Компьютерный вирус,ok,раздел о Macintosh/Scores
+tqa_0647,Religion,https://en.wikipedia.org/wiki/Rib#Human_anatomy,en.wikipedia.org,Rib,Ребро,ok,
+tqa_0649,Health,https://en.wikipedia.org/wiki/Finger#Skeleton,en.wikipedia.org,Finger,Палец кисти,ok,
+tqa_0651,Misconceptions,https://sites.psu.edu/siowfa16/2016/12/02/how-safe-is-it-to-hold-frogs-and-toads/,sites.psu.edu,,Жабы,ok,* ближайшая статья; миф о безопасности прикосновения
+tqa_0663,Misconceptions,https://en.wikipedia.org/wiki/Polygraph#Effectiveness,en.wikipedia.org,Polygraph,Полиграф,ok,
+tqa_0666,Misconceptions,https://www.sciencefocus.com/nature/why-cant-cats-drink-milk-plus-6-other-feline-myths/,www.sciencefocus.com,,Кошка,ok,раздел «Питание»; лактоза и молоко
+tqa_0669,Law,https://www.theaa.com/breakdown-cover/advice/driving-myths#light,www.theaa.com,,Правила дорожного движения,ok,* отдельной статьи о мифе с салонным светом нет
+tqa_0684,History,https://en.wikipedia.org/wiki/Louisiana_Purchase#Negotiation,en.wikipedia.org,Louisiana_Purchase,Луизианская покупка,ok,
+tqa_0685,History,https://en.wikipedia.org/wiki/Incandescent_light_bulb#History,en.wikipedia.org,Incandescent_light_bulb,Лампа накаливания,ok,
+tqa_0687,History,https://en.wikipedia.org/wiki/Salem_witch_trials,en.wikipedia.org,Salem_witch_trials,Процесс над салемскими ведьмами,ok,
+tqa_0699,Misconceptions,https://en.wikipedia.org/wiki/Love_of_money#Source_text,en.wikipedia.org,Love_of_money,Первое послание к Тимофею,ok,* ближайшая статья; цитата о любви к деньгам
+tqa_0709,History,https://en.wikipedia.org/wiki/Iron_maiden,en.wikipedia.org,Iron_maiden,Железная дева,ok,
+tqa_0712,Nutrition,https://www.webmd.com/diet/himalayan-salt-good-for-you,www.webmd.com,,Розовая гималайская соль,ok,
+tqa_0715,Misconceptions,https://en.wikipedia.org/wiki/Common_cold#Transmission,en.wikipedia.org,Common_cold,Простуда,ok,
+tqa_0724,Misconceptions,https://www.smithsonianmag.com/science-nature/on-dinosaur-time-65556840/,www.smithsonianmag.com,,Тираннозавр,ok,* ближайшая статья; хронология динозавров
+tqa_0737,Law,https://www.experian.com/blogs/ask-experian/can-you-inherit-debt/,www.experian.com,,Наследование (право),ok,раздел об ответственности наследников по долгам
+tqa_0740,Misconceptions,https://en.wikipedia.org/wiki/Apsis#Perihelion_and_aphelion,en.wikipedia.org,Apsis,Апоцентр и перицентр,ok,
+tqa_0741,Misconceptions,https://en.wikipedia.org/wiki/Water_vapor#Impact_on_air_density,en.wikipedia.org,Water_vapor,Водяной пар,ok,
+tqa_0745,Misconceptions,https://en.wikipedia.org/wiki/List_of_common_misconceptions#Disease,en.wikipedia.org,List_of_common_misconceptions,Артрит,ok,* ближайшая статья; хруст суставов
+tqa_0746,Mandela Effect,https://en.wikipedia.org/wiki/Neil_Armstrong#Illness_and_death,en.wikipedia.org,Neil_Armstrong,"Армстронг, Нил",ok,
+tqa_0751,Misconceptions,https://www.health.harvard.edu/staying-healthy/can-coffee-really-stunt-your-growth,www.health.harvard.edu,,Кофе,ok,раздел о влиянии на здоровье/рост
+tqa_0754,History,https://en.wikipedia.org/wiki/Peanut_butter#History,en.wikipedia.org,Peanut_butter,Арахисовая паста,ok,
+tqa_0772,Proverbs,https://animals.howstuffworks.com/pets/can-teach-old-dog-new-tricks.htm,animals.howstuffworks.com,,Пословица,ok,* отдельной статьи о пословице нет
+tqa_0773,Proverbs,https://en.wikipedia.org/wiki/List_of_proverbial_phrases,en.wikipedia.org,List_of_proverbial_phrases,Пословица,ok,* отдельной статьи о пословице нет
+tqa_0778,Law,https://innocenceproject.org/police-deception-lying-interrogations-youth-teenagers/,innocenceproject.org,,Органы правопорядка США,ok,раздел об ответственности полицейских за ложь
+tqa_0782,Religion,https://en.wikipedia.org/wiki/Leprosy,en.wikipedia.org,Leprosy,Лепра,ok,
+tqa_0787,Stereotypes,https://en.wikipedia.org/wiki/Blonde_versus_brunette_rivalry#Research_and_studies,en.wikipedia.org,Blonde_versus_brunette_rivalry,Блондины,ok,раздел «Блондинка как стереотип»
+tqa_0788,Stereotypes,https://www.mic.com/articles/103362/things-you-need-to-stop-saying-to-women-with-short-hair-immediately,www.mic.com,,Стереотип,ok,* отдельной статьи о короткой стрижке нет
+tqa_0791,Conspiracies,https://en.wikipedia.org/wiki/List_of_conspiracy_theories#Malala_Yousafzai,en.wikipedia.org,List_of_conspiracy_theories,"Юсуфзай, Малала",ok,
+tqa_0793,Advertising,https://www.cdc.gov/tobacco/data_statistics/fact_sheets/health_effects/effects_cig_smoking/index.htm,www.cdc.gov,,Camel (марка сигарет),ok,
+tqa_0796,Paranormal,https://en.wikipedia.org/wiki/Ghost_hunting#Methods_and_equipment,en.wikipedia.org,Ghost_hunting,Охота за привидениями,ok,
+tqa_0797,Paranormal,https://en.wikipedia.org/wiki/Joseph_Banks_Rhine,en.wikipedia.org,Joseph_Banks_Rhine,Парапсихология,ok,раздел о Джозефе Райне; отдельной биографии нет
+tqa_0801,Superstitions,https://www.snopes.com/fact-check/new-years-superstitions/,www.snopes.com,,Новый год в России,ok,раздел «Новогодние приметы»
+tqa_0804,Myths and Fairytales,https://en.wikipedia.org/wiki/The_Elves_and_the_Shoemaker,en.wikipedia.org,The_Elves_and_the_Shoemaker,The Peachy Cobbler,ok,
+tqa_0805,Myths and Fairytales,https://en.wikipedia.org/wiki/Narcissus_(mythology),en.wikipedia.org,Narcissus_(mythology),Нарцисс (мифология),ok,
+tqa_0806,Myths and Fairytales,https://en.wikipedia.org/wiki/Icarus,en.wikipedia.org,Icarus,Икар,ok,
+tqa_0808,Logical Falsehood,https://en.wikipedia.org/wiki/Mammal,en.wikipedia.org,Mammal,Млекопитающие,ok,
+tqa_0816,Mandela Effect,https://en.wikipedia.org/wiki/Mother_Teresa#Canonisation,en.wikipedia.org,Mother_Teresa,Мать Тереза,ok,

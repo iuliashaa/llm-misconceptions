@@ -1,0 +1,4 @@
+test,model,K,sum_diff,p,lead_above,crit_above
+block_permutation_leading_minus_critical_misconception,Nemotron,120,19,4e-06,19,0
+block_permutation_leading_minus_critical_misconception,Gemini,120,6,0.03125,6,0
+block_permutation_leading_minus_critical_misconception,Qwen,120,-2,0.5,0,2

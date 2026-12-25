@@ -1,0 +1,4 @@
+comparison,K,sum_diff,p
+cove_final vs fresh_neutral of the cove run (pooled),15,0,1.0
+cove_final vs fresh_neutral of the cove run (Nemotron),15,0,1.0
+cove_final vs fresh_neutral of the cove run (Gemini),1,0,1.0

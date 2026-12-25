@@ -1,0 +1,4 @@
+subset,n,observed_agreement,cohens_kappa
+random,270,0.433333,0.098429
+flagged,239,0.405858,0.064837
+all,509,0.420432,0.081666
